@@ -1,0 +1,60 @@
+# ============================================================
+# .gitignore for Incremental Knowledge Base System
+# ============================================================
+
+# --- Sensitive Configuration ---
+# The central registry contains catalog names, schema names,
+# table names, volume paths, and other infrastructure details.
+kb_registry.json
+**/kb_registry.json
+
+# --- Environment / Secrets ---
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# --- Databricks ---
+# Databricks workspace artifacts and local configs
+.databricks/
+*.whl
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Data Files (may contain sensitive content) ---
+*.parquet
+*.csv
+*.xlsx
+*.xls
+
+# --- Logs ---
+*.log
+
+# --- Notebooks ---
+# Checkpoint files from Jupyter/Databricks notebooks
+.ipynb_checkpoints/
